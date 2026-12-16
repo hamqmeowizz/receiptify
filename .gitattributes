@@ -1,0 +1,17 @@
+# Normalize text in Git and retain executable shell-script line endings.
+* text=auto eol=lf
+*.dart text eol=lf
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=lf
+
+# Supplied artwork, fonts, fixtures and demonstration media are binary.
+*.png binary
+*.ico binary
+*.ttf binary
+*.mp4 binary
+*.jar binary
+
+# Keep the supplied font licences byte-for-byte, including upstream whitespace.
+assets/fonts/*-OFL.txt -text -whitespace
